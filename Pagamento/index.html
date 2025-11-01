@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagamento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="progress-bar">
+        <ul>
+            <li>
+                <span class="label">Pedido</span>
+            </li>
+            <li class="current-payment">
+                <span class="label">Pagamento</span>
+            </li>
+            <li>
+                <span class="label">Avaliação</span>
+            </li>
+        </ul>
+    </nav>
+
+
+    <div class="contener_payment">
+        <h1>Pagamento</h1>
+        <div class="description_order">
+            <h3 class="title_order">Resumo do Pedido</h3>
+            <div class="imagem_name">
+                <div class="imagem">
+                    <img src="https://images.unsplash.com/photo-1569529465841-dfecdab7503b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400"
+                        alt="">
+                </div>
+                <div class="name_oder">
+                    Red Label
+                </div>
+            </div>
+            <p>Valor do pedido: <span>R$ 45,00</span></p>
+            <p>Desconto: <span class="span_discount">- R$ 5,00</span></p>
+            <p class="total">Total a pagar: <span class="span_total">R$ 40,00</span></p>
+        </div>
+        <div class="payment_method">
+            <h2>Forma de Pagamento</h2>
+            <form class="form_payment">
+                <div class="method">
+                    <img src="/Images/pix.png" alt="">
+                    <div>
+                        <label for="pix">PIX</label>
+                        <div class="description_payment">Pagamento instantâneo</div>
+                    </div>
+                    <input type="radio" name="payment" id="pix">
+                </div>
+                <div class="method">
+                    <img src="/Images/credit-card.png" alt="">
+                    <div>
+                        <label for="credito">Cartão de Crédito</label>
+                        <div class="description_payment">À vista ou parcelado</div>
+                    </div>
+                    <input type="radio" name="payment" id="credito">
+                </div>
+                <div class="method">
+                    <img src="/Images/credit-card.png" alt="">
+                    <div>
+                        <label for="debito">Cartão de Débito</label>
+                        <div class="description_payment">Débito em conta</div>
+                    </div>
+                    <input type="radio" name="payment" id="debito">
+                </div>
+            </form>
+        </div>
+        <button>Finalizar Pagamento</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

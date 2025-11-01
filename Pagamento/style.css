@@ -1,0 +1,297 @@
+body {
+    background: #141617;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+.progress-bar {
+    background: #141617;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.progress-bar ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 36px;
+}
+
+.progress-bar li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ededed;
+    font-weight: 600;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 1.04rem;
+    opacity: 0.75;
+    position: relative;
+}
+
+
+.progress-bar li.current-payment,
+.progress-bar li.current-payment .label {
+    color: #41a1ff;
+    ;
+    /* ou qualquer cor desejada */
+    opacity: 1;
+    font-weight: bold;
+}
+
+
+.progress-bar li .label {
+    margin-left: 5px;
+}
+
+.progress-bar li:not(:last-child)::after {
+    content: "";
+    display: inline-block;
+    width: 36px;
+    height: 2px;
+    background: #333;
+    border-radius: 1px;
+    margin-left: 13px;
+    margin-right: 6px;
+    opacity: 0.4;
+}
+
+.progress-bar li.active .label,
+.progress-bar li.active .icon {
+    color: #41a1ff;
+    font-weight: 700;
+}
+
+.contener_payment {
+    max-width: 80vw;
+    padding-left: 1vw;
+    padding-right: 1vw;
+    margin: 32px auto 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    color: #fff;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 32px;
+    letter-spacing: 0.5px;
+}
+
+.description_order {
+    background: #292b2e;
+    border-radius: 16px;
+    padding: 28px 26px 18px 26px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.description_order > p {
+    color: #fff;
+    font-size: 1.17rem;
+    margin: 0 0 14px 0;
+    font-weight: bold;
+}
+
+.imagem_name {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.imagem {
+    width: 90px;
+    height: 90px;
+    overflow: hidden;
+    border-radius: 50%;
+    background: #111;
+    flex-shrink: 0;
+}
+
+.imagem img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: #111;
+    object-fit: cover;
+}
+
+.name_oder {
+    font-size: 1.03rem;
+    font-weight: 600;
+    color: #ededed;
+    margin-left: 4px;
+}
+
+.description_order p {
+    margin: 5px 0;
+    font-size: 1.03rem;
+    display: flex;
+    justify-content: space-between;
+    color: #ededed;
+    font-weight: 400;
+}
+
+.description_order p span {
+    margin-left: 16px;
+}
+
+.description_order p {
+    margin-top: 20px;
+}
+
+.description_order p:nth-child(5) span {
+    color: #41a1ff;
+    font-weight: 500;
+}
+
+.description_order p:nth-child(4) span {
+    color: #00ce68;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.description_order .total {
+    margin-top: 10px;
+    font-size: 1.13rem;
+    font-weight: bold;
+    color: white;
+    border-top: 1.5px solid #353638;
+    padding-top: 8px;
+    margin-top: 7px;
+    justify-content: space-between;
+}
+
+.payment_method {
+    width: 100%;
+    margin-top: 28px;
+}
+
+.payment_method h2 {
+    font-size: 1.1rem;
+    color: #fff;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+.form_payment {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Caixa do método */
+.method {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #191b1e;
+    border: 2px solid #44453a;
+    border-radius: 12px;
+    padding: 14px 18px 10px 14px;
+    cursor: pointer;
+    transition: border 0.15s, background 0.15s;
+    gap: 16px;
+    position: relative;
+}
+
+.method img {
+    width: 29px;
+    height: 29px;
+    margin-right: 15px;
+    object-fit: contain;
+}
+
+.method>div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.method label {
+    font-weight: bold;
+    color: #fff;
+    font-size: 1rem;
+    margin-bottom: 3px;
+    cursor: pointer;
+}
+
+.description_payment {
+    color: #b3b5ba;
+    font-size: 0.96rem;
+    font-weight: 400;
+    margin-left: 0;
+    margin-top: 0;
+}
+
+.method input[type='radio'] {
+    width: 19px;
+    height: 19px;
+    accent-color: #1776ed;
+    margin-left: 10px;
+    margin-right: 0;
+    cursor: pointer;
+}
+
+/* Realce o método selecionado */
+.method input[type='radio']:checked~label,
+.method.selected label {
+    color: #41a1ff;
+}
+
+/* Caixa azul e borda ao selecionar */
+.method input[type='radio']:checked,
+.method.selected {
+    border: 2px solid #41a1ff;
+    background: #232a34;
+}
+
+
+
+.method input[type='radio']:focus {
+    outline: none;
+}
+
+button {
+    background: #1563d5;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 0;
+    font-size: 1.13rem;
+    width: 100%;
+    font-weight: 600;
+    margin-top: 32px;
+    transition: background 0.13s;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2177e4;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+    .contener_payment {
+        max-width: 98vw;
+        padding-left: 1vw;
+        padding-right: 1vw;
+    }
+
+    .description_order {
+        padding: 18px 8px 12px 8px;
+    }
+
+    .method {
+        gap: 5px;
+    }
+}
